@@ -471,6 +471,27 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
     <p class="section-note"><strong>Coming up:</strong> files and folders, <code>grep</code> and pipes, permissions (<code>chmod</code>), <code>sudo</code> and <code>apt</code>, logs (<code>journalctl</code>), services (<code>systemctl</code>), then Linux break/fix tickets on an Ubuntu Server VM.</p>
   </section>
 
+  <section aria-labelledby="ccna-h">
+    <h2 id="ccna-h">Cisco networking (CCNA)</h2>
+    <p class="section-note">I'm studying for the CCNA with a series of 11 hands-on labs in Cisco Packet Tracer, from connecting two PCs up to VLANs, routing and DHCP. This list grows as I finish labs. I only list what I've built myself.</p>
+    <div class="setup">
+      <div class="machine"><strong>Tool</strong><span>Cisco Packet Tracer 9.0 on my Ubuntu laptop</span></div>
+      <div class="machine"><strong>Course progress</strong><span>Lab 1 of 11 (started Dec 2026)</span></div>
+    </div>
+    <p class="section-note"><strong>Practiced so far:</strong> choosing the right cable (console vs. straight-through vs. cross-over) · connecting two PCs with a cross-over cable · reading link lights to confirm the link is up · troubleshooting a "cable cannot be connected to that port" error (wrong cable type selected) · building a small office LAN with a Cisco 2960 switch and straight-through cables · watching Spanning Tree (STP) bring ports from orange to green · static IPv4 addressing with a /24 mask · troubleshooting a failed <code>ping</code> with <code>ipconfig</code> on both ends (the target address didn't exist on the network), then fixing the addressing and getting 4/4 replies</p>
+    <div class="evidence">
+      <figure>
+        <a href="img/ccna-1-topology.jpg" target="_blank" rel="noopener"><img src="img/ccna-1-topology.jpg" alt="Packet Tracer topology with PC0 and PC1 connected to a Cisco 2960 switch, all link lights green" loading="lazy" width="660" height="760"></a>
+        <figcaption><b>1</b> Two PCs on a Cisco 2960 switch, all links up.</figcaption>
+      </figure>
+      <figure>
+        <a href="img/ccna-2-ping-success.jpg" target="_blank" rel="noopener"><img src="img/ccna-2-ping-success.jpg" alt="Packet Tracer PC command prompt showing ipconfig 192.168.1.2 and a ping to 192.168.1.11 with 4 replies and 0 percent loss" loading="lazy" width="815" height="685"></a>
+        <figcaption><b>2</b> After fixing the IP plan: 4/4 replies, 0% loss.</figcaption>
+      </figure>
+    </div>
+    <p class="section-note"><strong>Coming up:</strong> designing an <strong>IP address plan</strong> from scratch for a small-office scenario and building it in Packet Tracer, switches and MAC address tables, basic switch setup with SSH, routers and default gateways, VLANs and trunking, inter-VLAN routing, static routes, OSPF, and DHCP.</p>
+  </section>
+
   <section aria-labelledby="next-h">
     <h2 id="next-h">Coming next</h2>
     <p class="section-note">My current learning plan, in order:</p>
@@ -484,7 +505,7 @@ footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line)
     </ol>
   </section>
 
-  <footer>Updated Dec 1, 2026 · Connect with me on <a href="https://www.linkedin.com/in/marquisolinickjr/" target="_blank" rel="noopener">LinkedIn</a> · Resume available on request.</footer>
+  <footer>Updated Dec 14, 2026 · Connect with me on <a href="https://www.linkedin.com/in/marquisolinickjr/" target="_blank" rel="noopener">LinkedIn</a> · Resume available on request.</footer>
 </div>
 </body>
 </html>
